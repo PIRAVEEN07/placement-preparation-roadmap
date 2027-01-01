@@ -137,6 +137,9 @@ Begin with:
 
 Then gradually move toward more complex problem-solving techniques.
 
+**Try a one-pass array exercise:** Given a nonempty integer array, return `max(array) - min(array)`. For `[-9, -4, -12, -4]`, the result is `8`. A single value or an all-equal array returns `0`; initialize both extremes from the first value so all-negative arrays work. The scan takes `O(n)` time and `O(1)` extra space. [Try it on Worklio](https://worklio.dev/code/span).
+
+
 ---
 
 # 6. Data Structures & Algorithms
